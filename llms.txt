@@ -1,0 +1,19 @@
+# game-backend-leaked-key-drill
+
+> A typed Python drill for reporting and rotating a leaked game backend key while checking log blast radius.
+
+## What this repository proves
+
+User outcome: A runnable report-rotate-confirm workflow with typed game records and a signed callback check.
+Use case: leaked-key-response
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `os.environ.get("INFRAI_API_KEY")`
+
+Infrai capabilities used: account.keys.suspected_compromise, account.keys.rotate, logs.search
+Runnable entry points: see README.md
+Verification sources: `tests/test_leaked_key_drill.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
